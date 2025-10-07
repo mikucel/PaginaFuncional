@@ -5,6 +5,6 @@
 -Brian Alarcon 
 -Brian Cabezas 
 -Eduardo Rivera 
--Sebastian Gonzales 
+-Sebastian Gonzalez
 -Ivan Perez
 
